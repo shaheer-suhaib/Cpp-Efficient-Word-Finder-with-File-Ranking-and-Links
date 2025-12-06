@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/image">
+        <file>icons8-about-100.png</file>
+        <file>icons8-back-button-100.png</file>
+        <file>icons8-check-document-64.png</file>
+        <file>icons8-check-document-100.png</file>
+        <file>icons8-delete-file-100.png</file>
+        <file>icons8-forward-button-100.png</file>
+        <file>icons8-hierarchy-100.png</file>
+        <file>icons8-question-100.png</file>
+        <file>icons8-quit-100.png</file>
+        <file>icons8-search-100.png</file>
+    </qresource>
+</RCC>

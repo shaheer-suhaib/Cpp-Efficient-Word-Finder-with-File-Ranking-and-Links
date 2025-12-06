@@ -1,0 +1,31 @@
+{
+	"BUILD_DIR" : "D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/build/Desktop_Qt_6_7_0_MinGW_64_bit-Debug/Final_Search_engine_autogen",
+	"CMAKE_BINARY_DIR" : "D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/build/Desktop_Qt_6_7_0_MinGW_64_bit-Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/build/Desktop_Qt_6_7_0_MinGW_64_bit-Debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine",
+	"CMAKE_SOURCE_DIR" : "D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine",
+	"INCLUDE_DIR" : "D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/build/Desktop_Qt_6_7_0_MinGW_64_bit-Debug/Final_Search_engine_autogen/include",
+	"INPUTS" : 
+	[
+		"D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/icons8-search-100.png",
+		"D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/icons8-back-button-100.png",
+		"D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/icons8-check-document-64.png",
+		"D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/icons8-check-document-100.png",
+		"D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/icons8-question-100.png",
+		"D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/icons8-forward-button-100.png",
+		"D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/icons8-hierarchy-100.png",
+		"D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/icons8-delete-file-100.png",
+		"D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/icons8-about-100.png",
+		"D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/icons8-quit-100.png"
+	],
+	"LOCK_FILE" : "D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/build/Desktop_Qt_6_7_0_MinGW_64_bit-Debug/CMakeFiles/Final_Search_engine_autogen.dir/AutoRcc_images_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "images" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_images.cpp",
+	"RCC_EXECUTABLE" : "D:/qt/6.7.0/mingw_64/./bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/build/Desktop_Qt_6_7_0_MinGW_64_bit-Debug/CMakeFiles/Final_Search_engine_autogen.dir/AutoRcc_images_EWIEGA46WW_Used.txt",
+	"SOURCE" : "D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/images.qrc",
+	"VERBOSITY" : 0
+}

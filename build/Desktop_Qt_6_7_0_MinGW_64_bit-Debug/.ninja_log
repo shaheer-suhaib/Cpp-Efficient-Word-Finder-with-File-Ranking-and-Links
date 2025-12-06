@@ -1,0 +1,40 @@
+# ninja log v5
+13	6338	7392684956961385	D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/build/Desktop_Qt_6_7_0_MinGW_64_bit-Debug/Final_Search_engine_autogen/mocs_compilation.cpp	dc05740c9e9504f5
+13	6338	7392684956961385	Final_Search_engine_autogen/mocs_compilation.cpp	dc05740c9e9504f5
+13	6338	7392684956961385	Final_Search_engine_autogen/timestamp	dc05740c9e9504f5
+6611	22172	7392685116859278	CMakeFiles/Final_Search_engine.dir/mainwindow.cpp.obj	c9e27999f7462dcd
+13	6338	7392684956961385	D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/build/Desktop_Qt_6_7_0_MinGW_64_bit-Debug/Final_Search_engine_autogen/timestamp	dc05740c9e9504f5
+6603	22479	7392685120085787	CMakeFiles/Final_Search_engine.dir/Final_Search_engine_autogen/mocs_compilation.cpp.obj	35f19ab7ac990b27
+6623	14495	7392685039744000	CMakeFiles/Final_Search_engine.dir/graph_view.cpp.obj	918cb3ca42daaa44
+11139	23381	7392685129047943	CMakeFiles/Final_Search_engine.dir/result.cpp.obj	35aff38bf0c90464
+6619	14617	7392685041051457	CMakeFiles/Final_Search_engine.dir/main.cpp.obj	802191d58ab8d189
+3701	12428	7392655361297740	Final_Search_engine.exe	7a11cd733a5785bb
+6615	11139	7392685006383912	CMakeFiles/Final_Search_engine.dir/tst.cpp.obj	ba9d23662c62fde1
+14495	23112	7392685126433008	CMakeFiles/Final_Search_engine.dir/Final_Search_engine_autogen/EWIEGA46WW/qrc_images.cpp.obj	dacc9a0c5966f437
+6607	11155	7392685006473496	CMakeFiles/Final_Search_engine.dir/graph.cpp.obj	3ac220ebd9443214
+11156	18074	7392685076006525	CMakeFiles/Final_Search_engine.dir/graph_queuries.cpp.obj	ca02f28aebe9c33c
+6339	6603	7392684961333792	Final_Search_engine_autogen/EWIEGA46WW/qrc_images.cpp	e5400346d52edb4c
+6339	6603	7392684961333792	D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/build/Desktop_Qt_6_7_0_MinGW_64_bit-Debug/Final_Search_engine_autogen/EWIEGA46WW/qrc_images.cpp	e5400346d52edb4c
+0	59	0	CMakeFiles/clean.additional	9999f49c0c425510
+61	82	0	clean	706119ba4f4f443c
+11	3730	7392685756006653	CMakeFiles/Final_Search_engine.dir/Final_Search_engine_autogen/mocs_compilation.cpp.obj	35f19ab7ac990b27
+3733	12362	7392685842244728	Final_Search_engine.exe	7a11cd733a5785bb
+0	36	0	CMakeFiles/clean.additional	9999f49c0c425510
+37	57	0	clean	706119ba4f4f443c
+9	2099	7392688834928826	Final_Search_engine_autogen/timestamp	dc05740c9e9504f5
+9	2099	7392688834928826	Final_Search_engine_autogen/mocs_compilation.cpp	dc05740c9e9504f5
+9	2099	7392688834928826	D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/build/Desktop_Qt_6_7_0_MinGW_64_bit-Debug/Final_Search_engine_autogen/timestamp	dc05740c9e9504f5
+9	2099	7392688834928826	D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/build/Desktop_Qt_6_7_0_MinGW_64_bit-Debug/Final_Search_engine_autogen/mocs_compilation.cpp	dc05740c9e9504f5
+2100	2196	7392688837160415	Final_Search_engine_autogen/EWIEGA46WW/qrc_images.cpp	e5400346d52edb4c
+2100	2196	7392688837160415	D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/build/Desktop_Qt_6_7_0_MinGW_64_bit-Debug/Final_Search_engine_autogen/EWIEGA46WW/qrc_images.cpp	e5400346d52edb4c
+2212	12451	7392688939290775	CMakeFiles/Final_Search_engine.dir/main.cpp.obj	802191d58ab8d189
+2222	13121	7392688945833963	CMakeFiles/Final_Search_engine.dir/graph_queuries.cpp.obj	ca02f28aebe9c33c
+2196	13220	7392688947291570	CMakeFiles/Final_Search_engine.dir/Final_Search_engine_autogen/mocs_compilation.cpp.obj	35f19ab7ac990b27
+13221	15193	7392688966570065	CMakeFiles/Final_Search_engine.dir/Final_Search_engine_autogen/EWIEGA46WW/qrc_images.cpp.obj	dacc9a0c5966f437
+2200	16002	7392688974878439	CMakeFiles/Final_Search_engine.dir/graph.cpp.obj	3ac220ebd9443214
+2204	16759	7392688981980194	CMakeFiles/Final_Search_engine.dir/tst.cpp.obj	ba9d23662c62fde1
+13121	24055	7392689052271007	CMakeFiles/Final_Search_engine.dir/graph_view.cpp.obj	918cb3ca42daaa44
+2217	24959	7392689064074854	CMakeFiles/Final_Search_engine.dir/mainwindow.cpp.obj	c9e27999f7462dcd
+12451	29769	7392689112752232	CMakeFiles/Final_Search_engine.dir/result.cpp.obj	35aff38bf0c90464
+23	4193	7392690103579453	CMakeFiles/Final_Search_engine.dir/Final_Search_engine_autogen/mocs_compilation.cpp.obj	35f19ab7ac990b27
+4195	13128	7392690192831687	Final_Search_engine.exe	7a11cd733a5785bb

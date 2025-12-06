@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-3ff151c2722cfa0f8032.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Final_Search_engine",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Final_Search_engine::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Final_Search_engine-Debug-9627fab8e26a879cd88c.json",
+					"name" : "Final_Search_engine",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Final_Search_engine_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Final_Search_engine_autogen-Debug-acb59de6ace0c71dbd69.json",
+					"name" : "Final_Search_engine_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Final_Search_engine_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Final_Search_engine_autogen_timestamp_deps-Debug-735a39581ee7322b083f.json",
+					"name" : "Final_Search_engine_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine/build/Desktop_Qt_6_7_0_MinGW_64_bit-Debug",
+		"source" : "D:/DE 44 CE 2022/mySemData/sem 4/dsa/project/Final_Search_engine"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}
